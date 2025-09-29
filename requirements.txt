@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-openai
+python-dotenv
+transformers==4.56.0
+accelerate==0.33.0
+flash_attn==2.0.2
